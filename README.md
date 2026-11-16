@@ -2,4 +2,4 @@
 
 Nuestro algoritmo hace lo siguiente:
 
-![til](fuego_simulacion.gif)
+<img src="fuego_simulacion.gif" width="50%" height="50%"/>
